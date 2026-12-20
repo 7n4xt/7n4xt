@@ -15,8 +15,6 @@ abdulmalek@homelab
  Term     → kitty
  Virt     → Proxmox VE (homelab)
  Stack    → Wazuh · Pi-hole · Grafana
- CTF      → HackTheBox · Root-Me
- Status   → [████████░░] alternance mode
 ──────────────────────────────
 ```
 
