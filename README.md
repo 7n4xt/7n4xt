@@ -49,16 +49,6 @@ abdulmalek@homelab
 
 </div>
 
----
-
-## 📈 Activity Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=7n4xt&bg_color=2e3440&color=88c0d0&line=81a1c1&point=88c0d0&area=true&area_color=81a1c1&hide_border=true&radius=6" width="95%"/>
-
-</div>
-
 
 ---
 
