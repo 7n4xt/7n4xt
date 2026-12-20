@@ -1,12 +1,4 @@
-<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=800&color=88C0D0&center=true&vCenter=true&repeat=true&width=600&height=45&lines=%24+whoami+%E2%86%92+Cybersecurity+Student;%24+target+%E2%86%92+Infra+%26+Security+Auditing;%24+method+%E2%86%92+Breaking+things+to+understand+them;%24+status+%E2%86%92+%5BACTIVE%5D+Hunting+for+alternance...;%24+goal+%E2%86%92+System+Admin" />
-
-</div>
-
-<br/>
-
----
 
 <img align="left" height="160" src="https://media1.tenor.com/m/3gAHuaD92m4AAAAC/initial-d-sil80.gif" />
 
